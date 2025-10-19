@@ -1,0 +1,51 @@
+.sty>table, .sty>tr, .sty>td, .sty>th{
+    border: 2px solid black;
+    /* border-collapse: collapse; with collapse the borders stay straight*/
+    border-radius: 15px;
+    border-color: red;
+    text-align: center;
+    width: 100%;
+    background-color: aqua;
+
+}
+table, tr, td{
+    border: 2px solid black;
+    /* border-collapse: collapse; with collapse the borders stay straight*/
+    border-collapse:initial;
+    text-align: center;
+    width: 100%;
+}
+th{
+    border: 2px solid black;
+    /* border-collapse: collapse; with collapse the borders stay straight*/
+    border-collapse:collapse;
+    text-align: center;
+    width: 100%;
+}
+table{
+    width: 100%;
+}
+#better-caption{
+    color: green;
+}
+#cooler{
+    border-spacing: 10px;
+}
+
+tr:nth-child(odd) {
+    color: red;
+  }
+td:nth-child(even){
+    font-weight: bold;
+  }
+
+#six{background-color: brown;}
+#col1{
+    background-color: #D6EEEE;
+    /* col can only use width visibility background and borders */
+}
+#col2{
+    background-color: rgb(230, 45, 45);
+ 
+    /* col can only use width visibility background and borders */
+}

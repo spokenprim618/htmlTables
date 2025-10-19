@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>semantics</title>
+   
+    <link rel="stylesheet" href="style.css">
+    <script src="scripts.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+</head>
+<body>
+<!-- tables -->
+<table class="sty">
+   <caption>horizontal table</caption>
+    <tr class='sty'>
+        <th class='sty' style = "width: 70%">Company</th>
+        <th class='sty'>Contact</th>
+        <th class='sty'>Country</th>
+        <th class='sty'>Games</th>
+        <th class='sty'>numbers</th>
+    </tr>
+    <tr class='sty'>
+        <td class='sty' id="one">Alfreds Futterkiste</td> 
+        <td class='sty' id="two">Maria Anders</td>
+        <td class='sty' id="three">Germany</td>
+        <td class='sty' id="four">Transformers</td>
+        <td class='sty' id="five">twenty-five</td>
+    </tr>
+    <tr class='sty' style = "height: 100px;">
+        <td class='sty' id="six">centro Comercial Moctezuma</td>
+        <td class='sty' id="seven">francisco Chang</td>
+        <td class='sty' id="eight">Mexico</td>
+        <td class='sty' id="nine">Xbox</td>
+        <td class='sty' id="ten">thirty-five hundred</td>
+    </tr>
+</table>
+<br>
+<table>  
+   <caption>vertical table</caption>
+    <tr>
+        <th id="one">person 1</th> 
+        <td id="two">Maria Anders</td>
+       
+    </tr>
+    <tr style = "height: 100px;">
+        <th id="six">person 2</th>
+        <td id="seven">francisco Chang</td>
+        </tr>
+</table>
+<br>
+<table id="cooler"> 
+    <caption id="better-caption">column span table</caption>
+    <tr>
+        <th id="one">person 1</th> 
+        <th id="two" colspan="2">sports</td>
+    </tr>
+    <tr style = "height: 100px;">
+        <th id="six">Maria Anders</th>
+        <td id="seven">Football</td>
+        <td>Baseball</td>
+        </tr>
+</table>
+<table>
+    <caption>col table</caption>
+    <colgroup >
+        <col id="col1" span="2">
+      </colgroup>
+    <colgroup >
+        <col id="col2" span="3">
+      </colgroup>
+     <tr>
+         <th>Company</th>
+         <th>Contact</th>
+         <th>Country</th>
+         <th>Games</th>
+         <th>numbers</th>
+     </tr>
+     <tr>
+         <td >Alfreds Futterkiste</td> 
+         <td >Maria Anders</td>
+         <td >Germany</td>
+         <td >Transformers</td>
+         <td >twenty-five</td>
+     </tr>
+     <tr >
+         <td >centro Comercial Moctezuma</td>
+         <td >francisco Chang</td>
+         <td >Mexico</td>
+         <td >Xbox</td>
+         <td>thirty-five hundred</td>
+     </tr>
+ </table>
+<script>
+
+  $("#one").click(function(){
+    $(this).css("border-style","dotted");
+  });
+
+
+
+  $("#two").click(function(){
+    $(this).css("border-style","dashed");
+  });
+
+
+
+  $("#three").click(function(){
+    $(this).css("border-style","solid");
+  });
+
+
+
+  $("#four").click(function(){
+    $(this).css("border-style","groove");
+  });
+
+
+
+  $("#five").click(function(){
+    $(this).css("border-style","ridge");
+  });
+
+
+
+  $("#six").hover(function(){
+    $(this).css("border-style","inset");
+  });
+  $("#seven").hover(function(){
+    $(this).css("border-style","outset");
+  });
+
+
+  $("#eight").click(function(){
+    $(this).css("border-style","none");
+  });
+
+
+  $("#nine").click(function(){
+    $(this).css("border-style","hidden");
+  });
+
+
+
+  $("#ten").click(function(){
+    $(this).css("border-style","double");
+  });
+</script>
+<h2>Text field</h2>
+<p>The <strong>input type="text"</strong> defines a one-line text input field:</p>
+<!-- strong tag can be used to make a piece of text bold. label is its name and input is the input box. For connects -->
+<form action="/action_page.php">
+  <label for="fname">First name:</label><br>
+ 
+  <input type="text" id="fname" name="fname"><br>
+ 
+  <label for="lname">Last name:</label><br>
+ 
+  <input type="text" id="lname" name="lname"><br><br>
+ 
+  <label for="username">Username:</label><br>
+ 
+  <input type="text" id="username" name="username"><br>
+ 
+  <label for="pwd">Password:</label><br>
+ 
+  <input type="password" id="pwd" name="pwd">
+  <p>Your favorite coding language</p>
+  <input type="radio" id="html" name="fav_language" value="HTML">
+  <label for="html">HTML</label><br>
+  <input type="radio" id="css" name="fav_language" value="CSS">
+  <label for="css">CSS</label><br>
+  <input type="radio" id="javascript" name="fav_language" value="JavaScript">
+  <label for="javascript">JavaScript</label>
+<p>Do you have a bike</p>
+<input type="checkbox" id="vehicle1" name="vehicle1" value="Bike">
+  <label for="vehicle1">Yes, I have a bike</label><br>
+  <label for="birthday">Birthday:</label>
+  <input type="date" id="birthday" name="birthday">
+  <p>any date</p>
+  <label for="datemax">Enter a date before 1980-01-01:</label>
+  <input type="date" id="datemax" name="datemax" max="1979-12-31"><br><br>
+  <label for="datemin">Enter a date after 2000-01-01:</label>
+  <input type="date" id="datemin" name="datemin" min="2000-01-02"><br><br>
+ 
+  <input type="submit" value="Submit">
+</form>
+<!--i must learn php next-->
+
+<!-- td stands for table data tr stands for table row th stands for table headers -->
+</body>
+</html>
